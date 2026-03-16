@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mode d'emploi complet de l'application CHRONO PRESTIGE. 16 chapitres avec instructions pas-à-pas, conseils et captures téléchargeables.">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Montserrat:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+
+
+  <!-- Favicon principal -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+
+  <!-- Version haute résolution -->
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192x192.png">
+
+  <!-- Option WebP moderne -->
+  <link rel="icon" type="image/webp" href="assets/favicon.webp">
+
+  <!-- Compatibilité Apple -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180x180.png">
+
+  <title>CHRONO PRESTIGE — Mode d'emploi</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+<style>
+
+</style>
+</head>
+<body>
+
+<!-- Progress overlay -->
+<div class="dl-progress" id="dlProgress" role="status" aria-live="polite" aria-label="Génération WebP en cours">
+  <div class="dl-bar-wrap"><div class="dl-bar" id="dlBar"></div></div>
+  <p class="dl-progress-text" id="dlText">Génération du fichier WebP…</p>
+</div>
+
+<!-- Site Header -->
+<header class="site-header" role="banner" aria-label="En-tête — Mode d'emploi CHRONO PRESTIGE">
+  <div>
+    <div class="site-title">CHRONO <span>PRESTIGE</span></div>
+    <div class="site-sub">Mode d'emploi complet — 16 chapitres</div>
+  </div>
+  <div class="d-flex align-items-center gap-3 flex-wrap">
+    <span class="badge-pill"><i class="bi bi-book-half me-1"></i>16 chapitres</span>
+    <span class="badge-pill green"><i class="bi bi-file-earmark-image me-1"></i>Export WebP</span>
+    <span class="badge-pill amber"><i class="bi bi-lightning-charge me-1"></i>Pas-à-pas illustré</span>
+    <span class="badge-pill blue"><i class="bi bi-universal-access me-1"></i>Accessibilité 100%</span>
+    <button class="btn-dl" id="btnDlAll" onclick="downloadAll()" aria-label="Télécharger les 16 chapitres en WebP">
+      <i class="bi bi-download" aria-hidden="true"></i> Tout télécharger
+    </button>
+  </div>
+</header>
+
+<!-- Stats bar -->
+<div class="stats-top" role="region" aria-label="Statistiques du mode d'emploi">
+  <div class="stat-item"><span class="stat-v">16</span><span class="stat-k">Chapitres</span></div>
+  <div class="stat-item"><span class="stat-v">12</span><span class="stat-k">Produits</span></div>
+  <div class="stat-item"><span class="stat-v">4</span><span class="stat-k">Niveaux fidélité</span></div>
+  <div class="stat-item"><span class="stat-v">3</span><span class="stat-k">Devises</span></div>
+  <div class="stat-item"><span class="stat-v">5</span><span class="stat-k">Catégories</span></div>
+  <div class="stat-item"><span class="stat-v">LocalStorage</span><span class="stat-k">Persistance</span></div>
+  <div class="stat-item"><span class="stat-v">WCAG AA</span><span class="stat-k">Accessibilité</span></div>
+</div>
+
+<!-- Filter bar -->
+<nav class="filter-bar" role="navigation" aria-label="Filtres par thème">
+  <span class="filter-label">Thème :</span>
+  <button class="filter-btn active" data-filter="all" onclick="filterCards(this,'all')" aria-pressed="true">Tout (16)</button>
+  <button class="filter-btn" data-filter="decouverte" onclick="filterCards(this,'decouverte')" aria-pressed="false">Découverte</button>
+  <button class="filter-btn" data-filter="catalogue" onclick="filterCards(this,'catalogue')" aria-pressed="false">Catalogue</button>
+  <button class="filter-btn" data-filter="achat" onclick="filterCards(this,'achat')" aria-pressed="false">Achat</button>
+  <button class="filter-btn" data-filter="compte" onclick="filterCards(this,'compte')" aria-pressed="false">Mon Compte</button>
+  <button class="filter-btn" data-filter="fidelite" onclick="filterCards(this,'fidelite')" aria-pressed="false">Fidélité</button>
+  <button class="filter-btn" data-filter="admin" onclick="filterCards(this,'admin')" aria-pressed="false">Admin</button>
+</nav>
+
+<!-- ═══ MANUAL GRID ═══ -->
+<main class="manual-grid" role="main" aria-label="Mode d'emploi — 16 chapitres de l'application CHRONO PRESTIGE">
+
+<!-- ══════════════════════════════════════════
+  CH 01 — DÉCOUVERTE DE L'INTERFACE
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="decouverte" aria-labelledby="title-c01">
+  <div class="card-toolbar">
+    <div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div>
+    <div class="card-section-name" id="title-c01">01 — Découverte de l'interface</div>
+    <div class="chapter-num">CH. 01</div>
+  </div>
+  <div class="manual-body" id="mk-c01" role="img" aria-label="Chapitre 1 — Découverte de l'interface. L'application CHRONO PRESTIGE s'ouvre avec un écran de chargement animé puis affiche la page d'accueil avec hero section, barre de navigation fixe et collection de montres de luxe. L'interface est organisée en 7 sections principales accessibles par défilement.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 01 — Premier accès</div>
+      <h2 class="chap-title">Découverte de l'interface</h2>
+      <p class="chap-desc">Comprendre la structure générale de l'application</p>
+    </div>
+    <!-- Illustration: structure -->
+    <div class="illus">
+      <div class="illus-label">Structure des 7 sections principales</div>
+      <div style="display:flex;flex-direction:column;gap:.25rem">
+        <div style="background:rgba(201,168,76,.07);border:1px solid rgba(201,168,76,.2);border-radius:4px;padding:.3rem .6rem;display:flex;align-items:center;gap:.5rem">
+          <div style="width:18px;height:18px;border-radius:3px;background:var(--gold);color:var(--obs);font-family:var(--mono);font-size:1rem;font-weight:700;display:flex;align-items:center;justify-content:center">★</div>
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--gold);font-weight:500">Navbar fixe</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--fig-label);margin-left:auto">position: sticky · z-index: 1000</span>
+        </div>
+        <div style="height:.15rem;background:rgba(255,255,255,.04);border-radius:2px"></div>
+        <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:.2rem">
+          <div style="background:var(--carbon);border:1px solid rgba(255,255,255,.07);border-radius:3px;padding:.25rem;text-align:center"><div style="font-size:1.3rem">🏠</div><div style="font-family:var(--mono);font-size:1.1rem;color:var(--silver);margin-top:.2rem">#hero</div></div>
+          <div style="background:var(--carbon);border:1px solid rgba(255,255,255,.07);border-radius:3px;padding:.25rem;text-align:center"><div style="font-size:1.3rem">🔍</div><div style="font-family:var(--mono);font-size:1.1rem;color:var(--silver);margin-top:.2rem">#search</div></div>
+          <div style="background:var(--carbon);border:1px solid rgba(201,168,76,.15);border-radius:3px;padding:.25rem;text-align:center"><div style="font-size:1.3rem">⌚</div><div style="font-family:var(--mono);font-size:1.1rem;color:var(--gold);margin-top:.2rem">#catalogue</div></div>
+          <div style="background:var(--carbon);border:1px solid rgba(255,255,255,.07);border-radius:3px;padding:.25rem;text-align:center"><div style="font-size:1.3rem">⭐</div><div style="font-family:var(--mono);font-size:1.1rem;color:var(--silver);margin-top:.2rem">#featured</div></div>
+          <div style="background:var(--carbon);border:1px solid rgba(255,255,255,.07);border-radius:3px;padding:.25rem;text-align:center"><div style="font-size:1.3rem">🏆</div><div style="font-family:var(--mono);font-size:1.1rem;color:var(--silver);margin-top:.2rem">#loyalty</div></div>
+          <div style="background:var(--carbon);border:1px solid rgba(255,255,255,.07);border-radius:3px;padding:.25rem;text-align:center"><div style="font-size:1.3rem">📧</div><div style="font-family:var(--mono);font-size:1.1rem;color:var(--silver);margin-top:.2rem">#newsletter</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Ouvrir le fichier <code style="background:var(--smoke);padding:.05rem .25rem;border-radius:2px;color:var(--gold)">index.html</code> dans un navigateur moderne</div>
+          <div class="step-detail">Chrome, Edge ou Firefox recommandés. L'écran de chargement s'affiche environ <strong style="color:var(--gold)">1,8 seconde</strong>, puis la page d'accueil apparaît automatiquement.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Observer la <strong style="color:var(--ivory)">barre de navigation fixe</strong> en haut de l'écran</div>
+          <div class="step-detail">Elle reste visible en permanence grâce à <span class="ui-key">position: sticky</span>. Elle contient : logo, liens de navigation, switcher devise, recherche, wishlist, panier et bouton utilisateur.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <div class="step-action">Défiler la page pour découvrir les <strong style="color:var(--ivory)">7 sections</strong></div>
+          <div class="step-detail">Hero → Défilant or → Recherche & Filtres → Catalogue → Sélection Maison → Club Prestige → Newsletter → Footer.</div>
+        </div>
+      </div>
+    </div>
+    <div class="callout tip" style="margin-top:.6rem"><div class="callout-icon">✦</div><div>Les liens de navigation (Accueil, Collection, etc.) effectuent un <strong>défilement fluide</strong> vers la section correspondante grâce à <code style="background:var(--smoke);padding:.05rem .25rem;border-radius:2px;color:var(--gold)">
+scroll-behavior: smooth
+</code>.</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">Premier lancement</span><span class="meta-tag blue">7 sections</span><span class="meta-tag green">Défilement fluide</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c01','01-decouverte')" aria-label="Télécharger le chapitre 1 Découverte en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 02 — NAVIGATION & NAVBAR
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="decouverte" aria-labelledby="title-c02">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c02">02 — Navigation & Barre d'outils</div><div class="chapter-num">CH. 02</div></div>
+  <div class="manual-body" id="mk-c02" role="img" aria-label="Chapitre 2 — Navigation et barre d'outils. La navbar contient le logo à gauche, les liens de navigation au centre, et 7 icônes à droite : bouton A accès admin, switcher devise euros dollars francs suisses, recherche, wishlist avec compteur, panier avec compteur, et bouton utilisateur connexion ou profil avec menu déroulant.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 02 — Interface</div>
+      <h2 class="chap-title">Navigation & Barre d'outils</h2>
+      <p class="chap-desc">Maîtriser tous les éléments de la barre de navigation</p>
+    </div>
+    <!-- Navbar illustration -->
+    <div class="illus">
+      <div class="illus-label">Anatomie de la navbar</div>
+      <div style="background:#0A0A0B;border:1px solid rgba(201,168,76,.15);border-radius:6px;padding:.5rem .75rem;display:flex;align-items:center;gap:.75rem">
+        <div style="display:flex;align-items:center;gap:.35rem;flex-shrink:0">
+          <div style="width:22px;height:22px;border-radius:3px;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.25);display:flex;align-items:center;justify-content:center;font-size:1rem">⌚</div>
+          <div style="font-family:var(--serif);font-size:1rem;font-weight:900;color:var(--ivory);white-space:nowrap">CHRONO <span style="color:var(--gold)">PRESTIGE</span></div>
+        </div>
+        <div style="flex:1;display:flex;gap:.1rem;justify-content:center;flex-wrap:wrap">
+          <span style="font-family:var(--sans);font-size:1rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);padding:.2rem .4rem;border-bottom:1px solid var(--gold)">Accueil</span>
+          <span style="font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--silver);padding:.2rem .4rem">Collection</span>
+          <span style="font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--silver);padding:.2rem .4rem">Sélection</span>
+          <span style="font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--silver);padding:.2rem .4rem">Prestige</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.25rem;flex-shrink:0">
+          <div style="background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.2);color:var(--silver);font-size:1rem;padding:.15rem .5rem;border-radius:2px;font-family:var(--mono)">A</div>
+          <div style="background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.2);color:var(--gold);font-size:1rem;padding:.15rem .5rem;border-radius:2px;font-family:var(--mono)">€</div>
+          <i class="bi bi-search" style="color:var(--silver);font-size:1.1rem;padding:.1rem .2rem"></i>
+          <div style="position:relative;padding:.1rem .2rem"><i class="bi bi-heart" style="color:var(--silver);font-size:1.1rem"></i><span style="position:absolute;top:-3px;right:-3px;background:var(--gold);color:var(--obs);font-size:1rem;font-weight:700;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center">2</span></div>
+          <div style="position:relative;padding:.1rem .2rem"><i class="bi bi-bag" style="color:var(--silver);font-size:1.1rem"></i><span style="position:absolute;top:-3px;right:-3px;background:var(--gold);color:var(--obs);font-size:1rem;font-weight:700;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center">3</span></div>
+          <div style="background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.25);border-radius:20px;padding:.15rem .4rem;display:flex;align-items:center;gap:.25rem"><div style="width:14px;height:14px;border-radius:50%;background:var(--gold);color:var(--obs);font-size:1rem;font-weight:700;font-family:var(--sans);display:flex;align-items:center;justify-content:center">PL</div><span style="font-family:var(--sans);font-size:1.1rem;color:var(--gold)">Patrick</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-bottom:.5rem">
+      <div class="sub-card">
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:600;color:var(--gold);margin-bottom:.4rem"><i class="bi bi-currency-exchange me-1" aria-hidden="true"></i>Changer de devise</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Cliquer sur le bouton <span class="ui-key">€</span> pour basculer entre <strong style="color:var(--ivory)">EUR · USD · CHF</strong>. Tous les prix se mettent à jour instantanément.</div>
+      </div>
+      <div class="sub-card">
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:600;color:var(--gold);margin-bottom:.4rem"><i class="bi bi-bag me-1" aria-hidden="true"></i>Badges dynamiques</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Les compteurs <span style="background:var(--gold);color:var(--obs);font-size:1rem;font-weight:700;padding:.1rem .35rem;border-radius:2px">n</span> sur ♡ et 🛍 se mettent à jour via <strong style="color:var(--ivory)">aria-live="polite"</strong>.</div>
+      </div>
+    </div>
+    <div class="callout info"><div class="callout-icon">ℹ</div><div>Le bouton <span class="ui-key">A</span> dans la navbar ouvre l'accès à l'<strong>Espace Administrateur</strong> (voir Chapitres 14–16).</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">Navbar sticky</span><span class="meta-tag blue">3 devises</span><span class="meta-tag green">Badges live</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c02','02-navigation')" aria-label="Télécharger le chapitre 2 Navigation en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 03 — RECHERCHE & FILTRES
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="catalogue" aria-labelledby="title-c03">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c03">03 — Recherche & Filtres</div><div class="chapter-num">CH. 03</div></div>
+  <div class="manual-body" id="mk-c03" role="img" aria-label="Chapitre 3 — Recherche et filtres. La barre de recherche filtre instantanément sur le nom la marque et la référence des montres. Les boutons de catégorie filtrent par Sport Dress Watch Diver Aviation et Complications. Le sélecteur de tri ordonne par prix croissant décroissant ou nouveauté. Le curseur de prix définit un budget maximum.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 03 — Catalogue</div>
+      <h2 class="chap-title">Recherche & Filtres</h2>
+      <p class="chap-desc">Trouver rapidement la montre idéale parmi 12 références</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Saisir un terme dans le <strong style="color:var(--ivory)">champ de recherche</strong></div>
+          <div class="step-detail">La recherche est <strong style="color:var(--gold)">instantanée</strong> (événement <code style="background:var(--smoke);padding:.05rem .25rem;border-radius:2px;color:var(--gold-l)">input</code>). Elle porte sur : nom, marque, référence et description. Ex : tapez <span class="ui-key">diver</span> ou <span class="ui-key">chrono</span>.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur un bouton de <strong style="color:var(--ivory)">catégorie</strong> pour filtrer</div>
+          <div class="step-detail">
+            <div style="display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.2rem">
+              <span class="ui-badge">Tout</span>
+              <span class="ui-badge-outline">Sport</span>
+              <span class="ui-badge-outline">Dress Watch</span>
+              <span class="ui-badge-outline">Diver</span>
+              <span class="ui-badge-outline">Aviation</span>
+              <span class="ui-badge-outline">Complications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <div class="step-action">Utiliser le <strong style="color:var(--ivory)">menu déroulant Tri</strong> pour ordonner les résultats</div>
+          <div class="step-detail">Options disponibles : Prix croissant · Prix décroissant · Nouveautés en premier · En vedette.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">4</div>
+        <div class="step-content">
+          <div class="step-action">Glisser le <strong style="color:var(--ivory)">curseur de prix</strong> pour définir un budget maximum</div>
+          <div class="step-detail">Plage : <strong style="color:var(--gold)">0 € → 100 000 €</strong>. Le label affiche le prix sélectionné en temps réel. Le catalogue se met à jour immédiatement.</div>
+        </div>
+      </div>
+    </div>
+    <div class="result-box"><div class="result-icon">✓</div><div class="result-text">Le compteur <strong>« N montre(s) trouvée(s) »</strong> s'affiche en haut du catalogue et est annoncé aux lecteurs d'écran via <strong>aria-live="polite"</strong>.</div></div>
+    <div class="callout tip" style="margin-top:.5rem"><div class="callout-icon">✦</div><div>Les filtres catégorie + recherche + prix s'<strong>appliquent simultanément</strong> : vous pouvez combiner « Diver » + budget « 20 000 € ».</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">Recherche temps réel</span><span class="meta-tag blue">5 catégories</span><span class="meta-tag green">4 tris</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c03','03-recherche-filtres')" aria-label="Télécharger le chapitre 3 Recherche en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 04 — FICHE PRODUIT
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="catalogue" aria-labelledby="title-c04">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c04">04 — Consulter une fiche produit</div><div class="chapter-num">CH. 04</div></div>
+  <div class="manual-body" id="mk-c04" role="img" aria-label="Chapitre 4 — Fiche produit. Cliquer sur une carte produit ou le bouton Voir la fiche ouvre une modale Bootstrap avec photo du produit miniatures vignettes, référence, prix dans la devise choisie, description, grille de spécifications techniques, sélecteur de quantité, stock disponible, bouton ajouter au panier et bouton ajouter aux favoris.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 04 — Produit</div>
+      <h2 class="chap-title">Consulter une fiche produit</h2>
+      <p class="chap-desc">Accéder à tous les détails d'une montre et l'ajouter au panier</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur une <strong style="color:var(--ivory)">carte produit</strong> ou le bouton <span class="ui-btn"><i class="bi bi-eye" aria-hidden="true"></i> Voir la fiche</span></div>
+          <div class="step-detail">Une modale Bootstrap s'ouvre avec l'intégralité des informations du produit sélectionné.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Explorer les <strong style="color:var(--ivory)">spécifications techniques</strong></div>
+          <div class="step-detail">La grille de specs affiche : Diamètre · Mouvement · Réserve de marche · Étanchéité · Matériaux · Référence officielle.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <div class="step-action">Ajuster la <strong style="color:var(--ivory)">quantité</strong> avec les boutons <span class="ui-key">−</span> et <span class="ui-key">+</span></div>
+          <div class="step-detail">La quantité est limitée au stock disponible. Le stock restant est affiché en temps réel (<span style="color:var(--green);">✓ En stock — 3 unités</span>).</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">4</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur <span class="ui-btn"><i class="bi bi-bag-plus" aria-hidden="true"></i> Ajouter au panier</span></div>
+          <div class="step-detail">Un toast de confirmation apparaît en bas à droite. Le badge du panier dans la navbar se met à jour automatiquement.</div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:.5rem">
+      <div class="callout success"><div class="callout-icon">✓</div><div>Cliquer sur <strong>♡</strong> pour ajouter/retirer de la wishlist. La modale se ferme avec <span class="ui-key">Échap</span> ou un clic hors du panneau.</div></div>
+      <div class="callout warn"><div class="callout-icon">⚠</div><div>Si le stock est à <strong>0</strong>, le bouton "Ajouter au panier" est désactivé et le badge <span class="ui-badge" style="background:rgba(255,100,100,.3);color:var(--red)">ÉPUISÉ</span> s'affiche.</div></div>
+    </div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">Modal Bootstrap</span><span class="meta-tag blue">Specs techniques</span><span class="meta-tag green">Gestion stock</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c04','04-fiche-produit')" aria-label="Télécharger le chapitre 4 Fiche Produit en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 05 — GESTION DU PANIER
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="achat" aria-labelledby="title-c05">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c05">05 — Gestion du panier</div><div class="chapter-num">CH. 05</div></div>
+  <div class="manual-body" id="mk-c05" role="img" aria-label="Chapitre 5 — Gestion du panier. Le panier s'ouvre en panneau latéral Bootstrap Offcanvas depuis l'icône sac en haut à droite. Il liste tous les articles avec quantité et prix, affiche le sous-total, indique la livraison offerte, calcule le total dans la devise choisie. On peut modifier les quantités, supprimer des articles, et procéder au paiement.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 05 — Achat</div>
+      <h2 class="chap-title">Gestion du panier</h2>
+      <p class="chap-desc">Consulter, modifier et valider votre sélection</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Ouvrir le panier via l'icône <i class="bi bi-bag ui-icon" aria-hidden="true"></i> dans la navbar</div>
+          <div class="step-detail">Un panneau <strong style="color:var(--gold)">Offcanvas Bootstrap</strong> s'ouvre depuis la droite en glissement fluide, affichant tous les articles.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Modifier les <strong style="color:var(--ivory)">quantités</strong> avec <span class="ui-key">−</span> / <span class="ui-key">+</span></div>
+          <div class="step-detail">Les totaux (sous-total et total) se recalculent en temps réel dans la devise active. La quantité minimum est 1.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <div class="step-action">Supprimer un article avec le bouton <span style="color:var(--red);font-size:1.1rem">✕</span></div>
+          <div class="step-detail">L'article est immédiatement retiré et le stock est restauré. Le badge panier de la navbar se met à jour.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">4</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur <span class="ui-btn"><i class="bi bi-credit-card" aria-hidden="true"></i> Procéder au paiement</span></div>
+          <div class="step-detail">Ce bouton n'est actif que si le panier contient au moins 1 article. Il ouvre le formulaire de commande (Chapitre 7).</div>
+        </div>
+      </div>
+    </div>
+    <!-- Totals illustration -->
+    <div class="illus">
+      <div class="illus-label">Calcul des totaux</div>
+      <div style="display:flex;flex-direction:column;gap:.2rem;padding:.1rem">
+        <div style="display:flex;justify-content:space-between;font-family:var(--sans);font-size:1.1rem"><span style="color:var(--silver)">Sous-total</span><span style="color:var(--pearl);font-weight:500">57 500 €</span></div>
+        <div style="display:flex;justify-content:space-between;font-family:var(--sans);font-size:1.1rem"><span style="color:var(--silver)">Frais de livraison</span><span style="color:var(--green);font-weight:600">Offerte</span></div>
+        <div class="mk-divider"></div>
+        <div style="display:flex;justify-content:space-between;font-family:var(--serif);font-size:1.2rem;font-weight:700"><span style="color:var(--ivory)">Total</span><span style="color:var(--gold)">57 500 €</span></div>
+      </div>
+    </div>
+    <div class="callout tip"><div class="callout-icon">✦</div><div>Le panier est <strong>persistant</strong> via LocalStorage. Il est restauré à chaque rechargement de page, même sans être connecté.</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">Offcanvas</span><span class="meta-tag blue">Persistant LS</span><span class="meta-tag green">Livraison offerte</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c05','05-panier')" aria-label="Télécharger le chapitre 5 Panier en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 06 — WISHLIST
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="catalogue" aria-labelledby="title-c06">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c06">06 — Liste de souhaits (Wishlist)</div><div class="chapter-num">CH. 06</div></div>
+  <div class="manual-body" id="mk-c06" role="img" aria-label="Chapitre 6 — Liste de souhaits. La wishlist se gère depuis le bouton cœur sur chaque carte produit ou depuis la fiche produit. La section wishlist apparaît sous la barre de recherche. Chaque favori peut être retiré ou ajouté directement au panier. La liste est persistante dans le LocalStorage.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 06 — Favoris</div>
+      <h2 class="chap-title">Liste de souhaits</h2>
+      <p class="chap-desc">Sauvegarder vos coups de cœur pour les retrouver facilement</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur l'icône <i class="bi bi-heart ui-icon" style="color:var(--silver)"></i> d'une carte produit pour <strong style="color:var(--ivory)">ajouter aux favoris</strong></div>
+          <div class="step-detail">L'icône devient <i class="bi bi-heart-fill ui-icon" style="color:var(--red)"></i> pour indiquer l'ajout. Le compteur ♡ de la navbar se met à jour instantanément.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur l'icône <i class="bi bi-heart ui-icon" aria-hidden="true"></i> de la navbar pour <strong style="color:var(--ivory)">afficher la section wishlist</strong></div>
+          <div class="step-detail">La section <code style="background:var(--smoke);padding:.05rem .25rem;border-radius:2px;color:var(--gold-l)">#wishlist-section</code> apparaît/disparaît par toggle au-dessus du catalogue.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <div class="step-action">Depuis la wishlist, cliquer <span class="ui-btn"><i class="bi bi-bag-plus" aria-hidden="true"></i> Au panier</span> pour ajouter directement</div>
+          <div class="step-detail">Ou cliquer <span style="background:rgba(255,100,100,.1);border:1px solid rgba(255,100,100,.25);color:var(--red);font-family:var(--sans);font-size:1.1rem;padding:.15rem .4rem;border-radius:3px">Retirer</span> pour supprimer le favori.</div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:.5rem">
+      <div class="sub-card">
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:600;color:var(--gold);margin-bottom:.35rem">Depuis la fiche produit</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Le bouton <span class="ui-btn-outline"><i class="bi bi-heart" aria-hidden="true"></i></span> dans la modale permet aussi de basculer l'état favori.</div>
+      </div>
+      <div class="sub-card">
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:600;color:var(--gold);margin-bottom:.35rem">Persistance</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Clé LocalStorage : <code style="color:var(--gold-l)">cp_wishlist</code>. Les favoris survivent au rechargement de page.</div>
+      </div>
+    </div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">Toggle</span><span class="meta-tag blue">cp_wishlist</span><span class="meta-tag green">aria-live</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c06','06-wishlist')" aria-label="Télécharger le chapitre 6 Wishlist en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 07 — CRÉER UN COMPTE
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="compte" aria-labelledby="title-c07">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c07">07 — Créer un compte membre</div><div class="chapter-num">CH. 07</div></div>
+  <div class="manual-body" id="mk-c07" role="img" aria-label="Chapitre 7 — Créer un compte. Cliquer Se connecter en haut à droite puis Créer un compte. Remplir le formulaire avec prénom nom adresse email unique et mot de passe. Le compte est créé localement dans le LocalStorage avec une clé encodée en Base64. La session s'ouvre automatiquement après inscription.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 07 — Compte</div>
+      <h2 class="chap-title">Créer un compte membre</h2>
+      <p class="chap-desc">S'inscrire pour accéder aux fonctionnalités personnalisées</p>
+    </div>
+    <!-- Form illustration -->
+    <div class="illus">
+      <div class="illus-label">Formulaire d'inscription — #registerModal</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:.4rem">
+        <div><div class="chap-eyebrow" style="font-size:1rem;margin-bottom:.25rem">Prénom *</div><div class="ui-field" style="display:block">Patrick</div></div>
+        <div><div class="chap-eyebrow" style="font-size:1rem;margin-bottom:.25rem">Nom *</div><div class="ui-field" style="display:block">Lemaire</div></div>
+        <div style="grid-column:1/-1"><div class="chap-eyebrow" style="font-size:1rem;margin-bottom:.25rem">Email * <span style="color:var(--blue)">(unique)</span></div><div class="ui-field" style="display:block">p.lemaire@mode83.fr</div></div>
+        <div style="grid-column:1/-1"><div class="chap-eyebrow" style="font-size:1rem;margin-bottom:.25rem">Mot de passe *</div><div class="ui-field" style="display:block;letter-spacing:.15em">••••••••</div></div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur <strong style="color:var(--ivory)">Se connecter</strong> dans la navbar (icône utilisateur)</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Dans la modale Connexion, cliquer <span class="ui-link">Créer un compte</span></div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <div class="step-action">Remplir le formulaire et soumettre avec <span class="ui-btn"><i class="bi bi-person-plus" aria-hidden="true"></i> Créer mon compte</span></div>
+          <div class="step-detail">L'email doit être unique (vérification automatique). Le compte est stocké via <code style="background:var(--smoke);padding:.05rem .25rem;border-radius:2px;color:var(--gold-l)">cp_users</code> et un profil <code style="color:var(--gold-l)">cp_user_{b64}</code> est créé.</div>
+        </div>
+      </div>
+    </div>
+    <div class="result-box"><div class="result-icon">✓</div><div class="result-text">La session s'ouvre automatiquement après inscription. La pill utilisateur apparaît dans la navbar avec vos initiales. Le Club Prestige est activé au niveau <strong>Bronze</strong>.</div></div>
+    <div class="callout info" style="margin-top:.4rem"><div class="callout-icon">ℹ</div><div>Toutes les données sont stockées en <strong>LocalStorage</strong> (côté navigateur). Vider le cache efface les comptes.</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">cp_users</span><span class="meta-tag blue">Email unique</span><span class="meta-tag green">Auto-connexion</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c07','07-creation-compte')" aria-label="Télécharger le chapitre 7 Création compte en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 08 — CONNEXION & SESSION
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="compte" aria-labelledby="title-c08">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c08">08 — Connexion & Déconnexion</div><div class="chapter-num">CH. 08</div></div>
+  <div class="manual-body" id="mk-c08" role="img" aria-label="Chapitre 8 — Connexion et déconnexion. Se connecter avec email et mot de passe depuis le bouton Se connecter. Une fois connecté la navbar affiche une pill avec les initiales et un menu déroulant Mon compte Mes commandes Club Prestige Se déconnecter. La session est restaurée automatiquement au rechargement grâce à cp_session dans le LocalStorage.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 08 — Session</div>
+      <h2 class="chap-title">Connexion & Déconnexion</h2>
+      <p class="chap-desc">Gérer votre session utilisateur</p>
+    </div>
+    <div class="grid-2" style="margin-bottom:.65rem">
+      <!-- Connected state -->
+      <div class="illus">
+        <div class="illus-label">État connecté</div>
+        <div style="background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);border-radius:20px;padding:.3rem .6rem;display:flex;align-items:center;gap:.35rem;width:fit-content">
+          <div style="width:20px;height:20px;border-radius:50%;background:var(--gold);color:var(--obs);font-size:1rem;font-weight:700;font-family:var(--sans);display:flex;align-items:center;justify-content:center">PL</div>
+          <span style="font-family:var(--sans);color:var(--gold)">Patrick</span>
+          <i class="bi bi-chevron-down" style="font-size:1rem;color:var(--silver)"></i>
+        </div>
+        <div style="background:var(--carbon);border:1px solid rgba(201,168,76,.15);border-radius:6px;margin-top:.3rem;overflow:hidden">
+          <div style="padding:.3rem .6rem;display:flex;align-items:center;gap:.3rem;font-family:var(--sans);font-size:1.1rem;color:var(--silver);border-bottom:1px solid rgba(255,255,255,.05)"><i class="bi bi-person" aria-hidden="true"></i> Mon compte</div>
+          <div style="padding:.3rem .6rem;display:flex;align-items:center;gap:.3rem;font-family:var(--sans);font-size:1.1rem;color:var(--silver);border-bottom:1px solid rgba(255,255,255,.05)"><i class="bi bi-trophy" aria-hidden="true"></i> Club Prestige</div>
+          <div style="padding:.3rem .6rem;display:flex;align-items:center;gap:.3rem;font-family:var(--sans);font-size:1.1rem;color:var(--red)"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> Déconnexion</div>
+        </div>
+      </div>
+      <!-- Guest state -->
+      <div class="illus">
+        <div class="illus-label">État invité</div>
+        <div style="display:flex;flex-direction:column;gap:.3rem">
+          <div style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:6px;padding:.35rem .5rem;display:flex;align-items:center;gap:.3rem;font-family:var(--sans);font-size:1.1rem;color:var(--silver)">
+            <i class="bi bi-person-circle" aria-hidden="true"></i> Se connecter
+          </div>
+          <div style="font-family:var(--sans);font-size:1.1rem;color:var(--fig-label);text-align:center">↑ Cliquer pour ouvrir la modale</div>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur <strong style="color:var(--ivory)">Se connecter</strong> → saisir Email + Mot de passe</div>
+          <div class="step-detail">En cas d'erreur, un message rouge <span style="color:var(--red);font-size:1.1rem">⚠ Email ou mot de passe incorrect</span> s'affiche.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Pour <strong style="color:var(--ivory)">se déconnecter</strong> : ouvrir le menu utilisateur → <span style="color:var(--red);font-size:1.1rem">Déconnexion</span></div>
+          <div class="step-detail">La clé <code style="background:var(--smoke);padding:.05rem .25rem;border-radius:2px;color:var(--gold-l)">cp_session</code> est effacée. Panier et wishlist reviennent à l'état global.</div>
+        </div>
+      </div>
+    </div>
+    <div class="callout tip"><div class="callout-icon">✦</div><div>La session est <strong>automatiquement restaurée</strong> au rechargement de la page grâce à la clé <code style="font-size:1.05rem">cp_session</code> dans LocalStorage.</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">cp_session</span><span class="meta-tag blue">Restauration auto</span><span class="meta-tag green">Menu dropdown</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c08','08-connexion')" aria-label="Télécharger le chapitre 8 Connexion en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 09 — PASSER UNE COMMANDE
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="achat" aria-labelledby="title-c09">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c09">09 — Passer une commande</div><div class="chapter-num">CH. 09</div></div>
+  <div class="manual-body" id="mk-c09" role="img" aria-label="Chapitre 9 — Passer une commande. Depuis le panier cliquer Procéder au paiement. Remplir le formulaire de livraison prénom nom adresse complète ville code postal téléphone. Vérifier le récapitulatif des articles et le total. Cliquer Confirmer la commande. Le stock est décrémenté automatiquement et les points fidélité sont crédités.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 09 — Commande</div>
+      <h2 class="chap-title">Passer une commande</h2>
+      <p class="chap-desc">Finaliser un achat en 4 étapes simples</p>
+    </div>
+    <!-- Funnel steps -->
+    <div style="display:flex;align-items:center;gap:.3rem;margin-bottom:.75rem">
+      <div style="flex:1;background:var(--gold);border-radius:4px;padding:.35rem;text-align:center">
+        <div style="font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--obs)">1</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:700;color:var(--obs);text-transform:uppercase;letter-spacing:.08em">Panier</div>
+      </div>
+      <div style="color:var(--gold);font-size:1.1rem">▶</div>
+      <div style="flex:1;background:rgba(201,168,76,.3);border-radius:4px;padding:.35rem;text-align:center">
+        <div style="font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--ivory)">2</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:500;color:var(--pearl);text-transform:uppercase;letter-spacing:.08em">Livraison</div>
+      </div>
+      <div style="color:var(--silver);font-size:1.1rem">▶</div>
+      <div style="flex:1;background:rgba(255,255,255,.05);border-radius:4px;padding:.35rem;text-align:center">
+        <div style="font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--silver)">3</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:400;color:var(--fig-label);text-transform:uppercase;letter-spacing:.08em">Validation</div>
+      </div>
+      <div style="color:var(--fig-label);font-size:1.1rem">▶</div>
+      <div style="flex:1;background:rgba(255,255,255,.04);border-radius:4px;padding:.35rem;text-align:center">
+        <div style="font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--fig-label)">4</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:400;color:var(--fig-label);text-transform:uppercase;letter-spacing:.08em">Confirmation</div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Depuis le panier, cliquer <span class="ui-btn"><i class="bi bi-credit-card" aria-hidden="true"></i> Procéder au paiement</span></div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Remplir le formulaire de livraison (tous les champs sont obligatoires)</div>
+          <div class="step-detail">Champs : Prénom · Nom · Adresse · Ville · Code postal · Téléphone. Validation native HTML5 (<code style="color:var(--gold-l)">required</code>).</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <div class="step-action">Vérifier le récapitulatif et cliquer <span class="ui-btn"><i class="bi bi-shield-check" aria-hidden="true"></i> Confirmer la commande</span></div>
+          <div class="step-detail">Le stock de chaque article est <strong style="color:var(--ivory)">décrémenté</strong> automatiquement. Les points Club Prestige sont crédités (<strong style="color:var(--gold)">1 pt par 100 €</strong>).</div>
+        </div>
+      </div>
+    </div>
+    <div class="callout warn"><div class="callout-icon">⚠</div><div>Si un article du panier atteint un stock de 0 avant la validation, la commande est bloquée et un avertissement s'affiche.</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">novalidate HTML5</span><span class="meta-tag blue">Stock auto</span><span class="meta-tag green">1pt / 100€</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c09','09-commande')" aria-label="Télécharger le chapitre 9 Commande en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 10 — CONFIRMATION & POINTS
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="achat" aria-labelledby="title-c10">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c10">10 — Confirmation & Points fidélité</div><div class="chapter-num">CH. 10</div></div>
+  <div class="manual-body" id="mk-c10" role="img" aria-label="Chapitre 10 — Confirmation et points fidélité. Après validation une modale de confirmation affiche le numéro de commande le total et les points fidélité gagnés. Un toast Bootstrap apparaît en bas à droite. Le panier est vidé automatiquement. Les points sont ajoutés au profil et le niveau Club Prestige est recalculé.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 10 — Post-commande</div>
+      <h2 class="chap-title">Confirmation & Points fidélité</h2>
+      <p class="chap-desc">Ce qui se passe après la validation de votre commande</p>
+    </div>
+    <!-- Confirmation modal illustration -->
+    <div class="illus">
+      <div class="illus-label">Modale de confirmation — #confirmModal</div>
+      <div style="background:var(--carbon);border:1px solid rgba(201,168,76,.2);border-radius:8px;padding:.75rem;text-align:center;max-width:280px;margin:0 auto">
+        <div style="width:40px;height:40px;border-radius:50%;background:rgba(201,168,76,.1);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto .4rem;font-size:1rem;color:var(--gold)">✓</div>
+        <div style="font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--ivory);margin-bottom:.2rem">Commande confirmée !</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver);margin-bottom:.5rem">Merci Patrick, votre commande est enregistrée.</div>
+        <div style="background:var(--smoke);border-radius:5px;padding:.35rem .5rem;text-align:left">
+          <div style="display:flex;justify-content:space-between;margin-bottom:.15rem"><span style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">N° commande</span><span style="font-family:var(--mono);font-size:1.1rem;color:var(--gold)">CP-20241215-7832</span></div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:.15rem"><span style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Total</span><span style="font-family:var(--serif);font-size:1.1rem;font-weight:700;color:var(--ivory)">57 500 €</span></div>
+          <div style="display:flex;justify-content:space-between"><span style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Points gagnés</span><span style="font-family:var(--serif);font-size:1.1rem;font-weight:700;color:var(--gold)">+575 pts</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="steps" style="margin-top:.5rem">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">✓</div>
+        <div class="step-content">
+          <div class="step-action">La modale affiche : N° commande, total et <strong style="color:var(--gold)">points gagnés</strong></div>
+          <div class="step-detail">Calcul : <strong>Total / 100</strong> arrondi à l'entier inférieur. Ex : 57 500 € → <strong style="color:var(--gold)">575 pts</strong>.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">✓</div>
+        <div class="step-content">
+          <div class="step-action">Le panier est <strong style="color:var(--ivory)">vidé automatiquement</strong></div>
+          <div class="step-detail">Badge panier → 0. Le toast de confirmation reste visible 3,5 secondes.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">✓</div>
+        <div class="step-content">
+          <div class="step-action">Les <strong style="color:var(--ivory)">niveaux fidélité</strong> sont recalculés en temps réel</div>
+          <div class="step-detail">Si le total de points franchit un seuil, le niveau change immédiatement dans la section Club Prestige.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">Auto-calcul pts</span><span class="meta-tag blue">Toast 3.5s</span><span class="meta-tag green">Panier vidé</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c10','10-confirmation')" aria-label="Télécharger le chapitre 10 Confirmation en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 11 — CLUB PRESTIGE — FIDÉLITÉ
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="fidelite" aria-labelledby="title-c11">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c11">11 — Club Prestige — Programme fidélité</div><div class="chapter-num">CH. 11</div></div>
+  <div class="manual-body" id="mk-c11" role="img" aria-label="Chapitre 11 — Club Prestige. 4 niveaux de fidélité Bronze 0 points Silver 500 points Gold 2000 points Platinum 5000 points. Chaque niveau débloque des réductions et avantages exclusifs. Les points s'accumulent à raison de 1 point par 100 euros dépensés. La section loyalty affiche la barre de progression vers le niveau suivant, le nombre de commandes, le taux de réduction actif et les cadeaux disponibles.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 11 — Fidélité</div>
+      <h2 class="chap-title">Club Prestige</h2>
+      <p class="chap-desc">Comprendre les niveaux et avantages du programme de fidélité</p>
+    </div>
+    <!-- Levels table -->
+    <div class="illus">
+      <div class="illus-label">Les 4 niveaux du Club Prestige</div>
+      <div style="display:flex;flex-direction:column;gap:.25rem">
+        <div style="display:grid;grid-template-columns:.5fr 1fr 1fr 1.5fr;gap:.3rem;padding:.2rem .3rem;background:rgba(255,255,255,.04);border-radius:3px">
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--fig-label)">Niveau</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--fig-label)">Seuil</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--fig-label)">Réduction</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--fig-label)">Avantages</span>
+        </div>
+        <div style="display:grid;grid-template-columns:.5fr 1fr 1fr 1.5fr;gap:.3rem;padding:.22rem .3rem;align-items:center;background:rgba(180,113,60,.04);border:1px solid rgba(180,113,60,.12);border-radius:3px">
+          <span class="level-badge lv-bronze" style="font-size:1rem">🥉 Bronze</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--pearl)">0 pts</span>
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">0%</span>
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Accès catalogue</span>
+        </div>
+        <div style="display:grid;grid-template-columns:.5fr 1fr 1fr 1.5fr;gap:.3rem;padding:.22rem .3rem;align-items:center;background:rgba(155,155,168,.04);border:1px solid rgba(155,155,168,.12);border-radius:3px">
+          <span class="level-badge lv-silver" style="font-size:1rem">🥈 Silver</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--pearl)">500 pts</span>
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">5%</span>
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Avant-premières</span>
+        </div>
+        <div style="display:grid;grid-template-columns:.5fr 1fr 1fr 1.5fr;gap:.3rem;padding:.22rem .3rem;align-items:center;background:rgba(201,168,76,.06);border:1px solid rgba(201,168,76,.2);border-radius:3px">
+          <span class="level-badge lv-gold" style="font-size:1rem">🥇 Gold</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--gold)">2 000 pts</span>
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--gold)">10%</span>
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--gold)">Ventes privées</span>
+        </div>
+        <div style="display:grid;grid-template-columns:.5fr 1fr 1fr 1.5fr;gap:.3rem;padding:.22rem .3rem;align-items:center;background:rgba(232,232,240,.04);border:1px solid rgba(232,232,240,.15);border-radius:3px">
+          <span class="level-badge lv-platinum" style="font-size:1rem">👑 Platinum</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:#E2E8F0">5 000 pts</span>
+          <span style="font-family:var(--sans);font-size:1.1rem;color:#E2E8F0">15%</span>
+          <span style="font-family:var(--sans);font-size:1.1rem;color:#E2E8F0">Conciergerie VIP</span>
+        </div>
+      </div>
+    </div>
+    <div class="callout tip"><div class="callout-icon">✦</div><div>Accéder à la section Club Prestige : cliquer <span class="ui-link">Club Prestige</span> dans la navbar ou dans le menu déroulant utilisateur (<strong>si connecté</strong>).</div></div>
+    <div class="callout info" style="margin-top:.35rem"><div class="callout-icon">ℹ</div><div>Le widget fidélité (<code>section#loyalty</code>) est <strong>visible uniquement si vous êtes connecté</strong>. Il affiche : badge niveau, points, barre de progression et historique.</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">4 niveaux</span><span class="meta-tag blue">Auto-calcul</span><span class="meta-tag green">Barre progression</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c11','11-club-prestige')" aria-label="Télécharger le chapitre 11 Club Prestige en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 12 — MULTI-DEVISE
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="catalogue" aria-labelledby="title-c12">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c12">12 — Switcher de devise</div><div class="chapter-num">CH. 12</div></div>
+  <div class="manual-body" id="mk-c12" role="img" aria-label="Chapitre 12 — Switcher de devise. Le bouton devise dans la navbar bascule entre Euro USD dollar et CHF franc suisse. Tous les prix du catalogue du panier et des totaux sont convertis instantanément. Le taux utilisé est fixe EUR base 1 USD 1.09 CHF 0.98. La devise choisie est mémorisée dans cp_currency du LocalStorage.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 12 — Devise</div>
+      <h2 class="chap-title">Switcher de devise</h2>
+      <p class="chap-desc">Afficher les prix en Euro, Dollar ou Franc suisse</p>
+    </div>
+    <!-- Currency switcher -->
+    <div class="illus">
+      <div class="illus-label">Les 3 devises disponibles</div>
+      <div style="display:flex;gap:.5rem;align-items:stretch">
+        <div style="flex:1;background:rgba(201,168,76,.1);border:2px solid var(--gold);border-radius:6px;padding:.5rem;text-align:center">
+          <div style="font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--gold)">€</div>
+          <div style="font-family:var(--sans);font-size:1.1rem;font-weight:600;color:var(--gold)">EUR</div>
+          <div style="font-family:var(--mono);font-size:1.1rem;color:var(--fig-label)">Base</div>
+          <div style="font-family:var(--sans);font-size:1.1rem;color:var(--gold-l);margin-top:.25rem">12 500 €</div>
+        </div>
+        <div style="flex:1;background:var(--carbon);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:.5rem;text-align:center">
+          <div style="font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--pearl)">$</div>
+          <div style="font-family:var(--sans);font-size:1.1rem;font-weight:600;color:var(--pearl)">USD</div>
+          <div style="font-family:var(--mono);font-size:1.1rem;color:var(--fig-label)">×1.09</div>
+          <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver);margin-top:.25rem">$13 625</div>
+        </div>
+        <div style="flex:1;background:var(--carbon);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:.5rem;text-align:center">
+          <div style="font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--pearl)">Fr</div>
+          <div style="font-family:var(--sans);font-size:1.1rem;font-weight:600;color:var(--pearl)">CHF</div>
+          <div style="font-family:var(--mono);font-size:1.1rem;color:var(--fig-label)">×0.98</div>
+          <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver);margin-top:.25rem">Fr 12 250</div>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur le bouton devise dans la navbar (<span class="ui-key">€</span> par défaut)</div>
+          <div class="step-detail">Chaque clic bascule vers la devise suivante dans l'ordre : <strong style="color:var(--ivory)">EUR → USD → CHF → EUR…</strong></div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Observer la <strong style="color:var(--ivory)">mise à jour instantanée</strong> de tous les prix</div>
+          <div class="step-detail">Catalogue, fiche produit, panier, totaux : tous les affichages de prix sont mis à jour en une seule opération.</div>
+        </div>
+      </div>
+    </div>
+    <div class="callout tip"><div class="callout-icon">✦</div><div>Le choix de devise est mémorisé dans <code style="font-size:1.05rem">cp_currency</code> (LocalStorage). Il est restauré au prochain chargement de la page.</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">EUR / USD / CHF</span><span class="meta-tag blue">cp_currency</span><span class="meta-tag green">Temps réel</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c12','12-devise')" aria-label="Télécharger le chapitre 12 Devise en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 13 — NEWSLETTER
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="compte" aria-labelledby="title-c13">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c13">13 — S'abonner à la newsletter</div><div class="chapter-num">CH. 13</div></div>
+  <div class="manual-body" id="mk-c13" role="img" aria-label="Chapitre 13 — Newsletter. La section newsletter est accessible en bas de page. Saisir l'adresse email et cliquer S'abonner. L'email est validé en format puis vérifié comme non-doublon. En cas de succès un message de confirmation vert apparaît. Les emails sont stockés dans cp_subscribers. La liste des abonnés est visible sous le formulaire.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 13 — Newsletter</div>
+      <h2 class="chap-title">S'abonner à la newsletter</h2>
+      <p class="chap-desc">Recevoir les actualités exclusives de la Maison</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Défiler jusqu'à la section <strong style="color:var(--ivory)">« L'Agenda de la Maison »</strong> ou cliquer <span class="ui-link">Contact</span> dans la navbar</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Saisir votre adresse email dans le champ <span class="ui-field">votre@email.com</span></div>
+          <div class="step-detail">La validation est double : format email correct + non-doublon dans la liste existante.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer <span class="ui-btn"><i class="bi bi-send" aria-hidden="true"></i> S'abonner</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:.5rem">
+      <div class="result-box" style="margin-top:0"><div class="result-icon">✓</div><div class="result-text"><strong>Succès :</strong> Message de confirmation vert. L'email apparaît dans la liste des abonnés sous le formulaire.</div></div>
+      <div class="callout danger" style="margin-top:0"><div class="callout-icon">✕</div><div><strong>Email déjà enregistré :</strong> Un message orange informe que l'adresse est déjà abonnée.</div></div>
+    </div>
+    <div class="illus" style="margin-top:.5rem">
+      <div class="illus-label">Stockage — LocalStorage</div>
+      <div style="background:var(--smoke);border-radius:4px;padding:.35rem .55rem;font-family:var(--mono);font-size:1.1rem;color:var(--gold-l)">
+        cp_subscribers = ["p.lemaire@mode83.fr", "m.dupont@mail.fr", …]
+      </div>
+    </div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">cp_subscribers</span><span class="meta-tag blue">Validation email</span><span class="meta-tag green">Anti-doublon</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c13','13-newsletter')" aria-label="Télécharger le chapitre 13 Newsletter en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 14 — ACCÈS ESPACE ADMIN
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="admin" aria-labelledby="title-c14">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c14">14 — Accéder à l'Espace Admin</div><div class="chapter-num">CH. 14</div></div>
+  <div class="manual-body" id="mk-c14" role="img" aria-label="Chapitre 14 — Accès espace admin. Cliquer le bouton A dans la navbar pour ouvrir l'overlay de connexion administrateur. Saisir le code d'accès administrateur. Une fois connecté le dashboard s'affiche avec les KPI statistiques. L'accès admin est totalement isolé du compte membre ordinaire.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 14 — Administration</div>
+      <h2 class="chap-title">Accéder à l'Espace Admin</h2>
+      <p class="chap-desc">Ouvrir le tableau de bord administrateur sécurisé</p>
+    </div>
+    <!-- Access flow illustration -->
+    <div class="illus">
+      <div class="illus-label">Flux d'accès administrateur</div>
+      <div style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap">
+        <div style="background:var(--smoke);border:1px solid rgba(255,255,255,.1);border-radius:5px;padding:.35rem .55rem;text-align:center">
+          <div style="font-family:var(--mono);font-size:1.3rem;color:var(--gold);font-weight:700">A</div>
+          <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Bouton navbar</div>
+        </div>
+        <div style="color:var(--gold);font-size:1.3rem">→</div>
+        <div style="background:var(--smoke);border:1px solid rgba(255,255,255,.1);border-radius:5px;padding:.35rem .55rem;text-align:center">
+          <div style="font-size:1.3rem">🔐</div>
+          <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Overlay code</div>
+        </div>
+        <div style="color:var(--gold);font-size:1.3rem">→</div>
+        <div style="background:rgba(74,158,255,.08);border:1px solid rgba(74,158,255,.2);border-radius:5px;padding:.35rem .55rem;text-align:center">
+          <div style="font-size:1.3rem">⚙</div>
+          <div style="font-family:var(--sans);font-size:1.1rem;color:var(--blue)">Dashboard</div>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <div class="step-action">Cliquer sur le bouton <span style="background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.2);color:var(--gold);font-family:var(--mono);font-size:1.1rem;font-weight:700;padding:.2rem .5rem;border-radius:3px">A</span> dans la barre de navigation</div>
+          <div class="step-detail">Ce bouton est toujours visible, qu'on soit connecté en tant que membre ou non.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <div class="step-action">Un overlay s'affiche — saisir le <strong style="color:var(--ivory)">code administrateur</strong></div>
+          <div class="step-detail">L'accès admin est <strong style="color:var(--gold)">totalement isolé</strong> du compte membre ordinaire. Les données admin et membre ne se mélangent pas.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <div class="step-action">Le <strong style="color:var(--ivory)">dashboard s'affiche</strong> avec les 4 indicateurs KPI</div>
+          <div class="step-detail">KPIs : Nb produits actifs · Nb membres · Nb abonnés newsletter · Nb commandes enregistrées.</div>
+        </div>
+      </div>
+    </div>
+    <div class="callout danger"><div class="callout-icon">🛡</div><div>Ne jamais partager le code admin. Pour <strong>se déconnecter</strong> de l'espace admin, utiliser le bouton « Déconnexion » en haut du dashboard.</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">Accès sécurisé</span><span class="meta-tag blue">Isolé membres</span><span class="meta-tag green">4 KPI</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c14','14-acces-admin')" aria-label="Télécharger le chapitre 14 Accès Admin en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 15 — ADMIN — GESTION CATALOGUE
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="admin" aria-labelledby="title-c15">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c15">15 — Admin — Gérer le catalogue</div><div class="chapter-num">CH. 15</div></div>
+  <div class="manual-body" id="mk-c15" role="img" aria-label="Chapitre 15 — Admin gestion catalogue. Dans l'espace admin la section Gestion Catalogue liste tous les produits avec leurs prix stocks et statuts. Bouton Ajouter pour créer un nouveau produit avec formulaire complet. Bouton crayon pour éditer un produit existant. Bouton corbeille pour supprimer avec double confirmation obligatoire. Activation et désactivation de la visibilité produit par toggle.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 15 — Admin</div>
+      <h2 class="chap-title">Gérer le catalogue produits</h2>
+      <p class="chap-desc">Ajouter, modifier, activer ou supprimer des montres du catalogue</p>
+    </div>
+    <!-- Admin table mini -->
+    <div class="illus">
+      <div class="illus-label">Interface de gestion — tableau des produits</div>
+      <div style="background:#0d1826;border:1px solid rgba(74,158,255,.12);border-radius:6px;overflow:hidden">
+        <div style="display:grid;grid-template-columns:1.5fr .8fr .5fr .6fr 70px;gap:.3rem;padding:.25rem .4rem;background:rgba(74,158,255,.06)">
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Produit</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Prix</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Stock</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Statut</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Actions</span>
+        </div>
+        <div style="display:grid;grid-template-columns:1.5fr .8fr .5fr .6fr 70px;gap:.3rem;padding:.22rem .4rem;align-items:center;border-top:1px solid rgba(255,255,255,.04)">
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--pearl)">Submariner Noir</span>
+          <span style="font-family:var(--serif);font-size:1.1rem;font-weight:700;color:var(--gold)">12 500 €</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--green)">3</span>
+          <div style="background:rgba(80,200,120,.08);border:1px solid rgba(80,200,120,.2);border-radius:20px;padding:.06rem .28rem;font-family:var(--sans);font-size:1rem;color:var(--green);text-align:center">Actif</div>
+          <div style="display:flex;gap:.2rem">
+            <div style="background:rgba(74,158,255,.1);border:1px solid rgba(74,158,255,.2);border-radius:3px;padding:.08rem .22rem;font-size:1rem;color:var(--blue)"><i class="bi bi-pencil" aria-hidden="true"></i></div>
+            <div style="background:rgba(255,100,100,.07);border:1px solid rgba(255,100,100,.15);border-radius:3px;padding:.08rem .22rem;font-size:1rem;color:var(--red)"><i class="bi bi-eye-slash" aria-hidden="true"></i></div>
+            <div style="background:rgba(255,100,100,.07);border:1px solid rgba(255,100,100,.15);border-radius:3px;padding:.08rem .22rem;font-size:1rem;color:var(--red)"><i class="bi bi-trash" aria-hidden="true"></i></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1.5fr .8fr .5fr .6fr 70px;gap:.3rem;padding:.22rem .4rem;align-items:center;border-top:1px solid rgba(255,255,255,.04);background:rgba(255,100,100,.02)">
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--pearl)">Octagon Sport</span>
+          <span style="font-family:var(--serif);font-size:1.1rem;font-weight:700;color:var(--gold)">28 000 €</span>
+          <span style="font-family:var(--mono);font-size:1rem;color:var(--red)">0</span>
+          <div style="background:rgba(255,100,100,.07);border:1px solid rgba(255,100,100,.2);border-radius:20px;padding:.06rem .28rem;font-family:var(--sans);font-size:1rem;color:var(--red);text-align:center">Épuisé</div>
+          <div style="display:flex;gap:.2rem">
+            <div style="background:rgba(74,158,255,.1);border:1px solid rgba(74,158,255,.2);border-radius:3px;padding:.08rem .22rem;font-size:1rem;color:var(--blue)"><i class="bi bi-pencil" aria-hidden="true"></i></div>
+            <div style="background:rgba(80,200,120,.07);border:1px solid rgba(80,200,120,.15);border-radius:3px;padding:.1rem .3rem;font-size:1rem;color:var(--green)"><i class="bi bi-eye" aria-hidden="true"></i></div>
+            <div style="background:rgba(255,100,100,.07);border:1px solid rgba(255,100,100,.15);border-radius:3px;padding:.08rem .22rem;font-size:1rem;color:var(--red)"><i class="bi bi-trash" aria-hidden="true"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num" aria-hidden="true">+</div>
+        <div class="step-content">
+          <div class="step-action"><strong style="color:var(--ivory)">Ajouter un produit</strong> : cliquer le bouton <span style="background:rgba(74,158,255,.1);border:1px solid rgba(74,158,255,.2);color:var(--blue);font-size:1.1rem;padding:.2rem .55rem;border-radius:3px"><i class="bi bi-plus"></i> Ajouter</span></div>
+          <div class="step-detail">Un formulaire s'ouvre : Marque · Nom · Référence · Prix · Catégorie · Stock · Description · Image URL.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">✎</div>
+        <div class="step-content">
+          <div class="step-action"><strong style="color:var(--ivory)">Modifier un produit</strong> : cliquer l'icône <i class="bi bi-pencil" style="color:var(--blue)"></i> sur la ligne du produit</div>
+          <div class="step-detail">Le formulaire se pré-remplit avec les valeurs existantes. Les modifications sont sauvegardées dans LocalStorage.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true">✕</div>
+        <div class="step-content">
+          <div class="step-action"><strong style="color:var(--red)">Supprimer un produit</strong> : cliquer <i class="bi bi-trash" style="color:var(--red)"></i> → confirmer dans l'overlay</div>
+          <div class="step-detail"><strong style="color:var(--red)">Double validation obligatoire</strong> — une overlay de confirmation apparaît avant toute suppression définitive.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">CRUD complet</span><span class="meta-tag blue">Double validation</span><span class="meta-tag green">12 produits</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c15','15-admin-catalogue')" aria-label="Télécharger le chapitre 15 Admin Catalogue en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+<!-- ══════════════════════════════════════════
+  CH 16 — ADMIN — GESTION MEMBRES
+══════════════════════════════════════════ -->
+<article class="manual-card" data-category="admin" aria-labelledby="title-c16">
+  <div class="card-toolbar"><div class="card-dots" aria-hidden="true"><div class="card-dot dot-red"></div><div class="card-dot dot-yellow"></div><div class="card-dot dot-green"></div></div><div class="card-section-name" id="title-c16">16 — Admin — Gérer les membres</div><div class="chapter-num">CH. 16</div></div>
+  <div class="manual-body" id="mk-c16" role="img" aria-label="Chapitre 16 — Admin gestion membres. La section gestion membres liste tous les comptes avec nom email niveau fidélité et statut actif ou bloqué. Fonctions disponibles activer désactiver un compte recherche par nom ou email réinitialiser les données d'un membre supprimer un compte avec double confirmation. Total points cumulés et statistiques affichés en haut.">
+    <div class="chap-header">
+      <div class="chap-eyebrow">Chapitre 16 — Admin</div>
+      <h2 class="chap-title">Gérer les membres</h2>
+      <p class="chap-desc">Consulter, activer, bloquer et gérer les comptes membres</p>
+    </div>
+    <!-- Members list illustration -->
+    <div class="illus">
+      <div class="illus-label">Interface de gestion membres</div>
+      <div style="background:#0d1826;border:1px solid rgba(74,158,255,.12);border-radius:6px;overflow:hidden">
+        <!-- Search row -->
+        <div style="padding:.35rem .5rem;border-bottom:1px solid rgba(74,158,255,.08);display:flex;gap:.3rem;align-items:center">
+          <div style="flex:1;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:3px;padding:.2rem .4rem;font-family:var(--mono);font-size:1.1rem;color:var(--silver)">🔍 Rechercher un membre…</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1.2fr 1.5fr .7fr .6fr 65px;gap:.25rem;padding:.22rem .4rem;background:rgba(74,158,255,.05)">
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Nom</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Email</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Niveau</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Statut</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:rgba(255,255,255,.6)">Actions</span>
+        </div>
+        <div style="display:grid;grid-template-columns:1.2fr 1.5fr .7fr .6fr 65px;gap:.25rem;padding:.2rem .4rem;align-items:center;border-top:1px solid rgba(255,255,255,.04)">
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--pearl)">Patrick L.</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--silver)">p.l@mode83.fr</span>
+          <span class="level-badge lv-gold" style="font-size:1rem">🥇 Gold</span>
+          <div style="background:rgba(80,200,120,.08);border:1px solid rgba(80,200,120,.2);border-radius:20px;padding:.04rem .25rem;font-family:var(--sans);font-size:1rem;color:var(--green);text-align:center">Actif</div>
+          <div style="display:flex;gap:.18rem">
+            <div style="background:rgba(245,158,11,.07);border:1px solid rgba(245,158,11,.2);border-radius:3px;padding:.07rem .2rem;font-size:1rem;color:var(--amber)" title="Désactiver"><i class="bi bi-person-slash" aria-hidden="true"></i></div>
+            <div style="background:rgba(74,158,255,.07);border:1px solid rgba(74,158,255,.2);border-radius:3px;padding:.07rem .2rem;font-size:1rem;color:var(--blue)" title="Réinitialiser"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i></div>
+            <div style="background:rgba(255,100,100,.07);border:1px solid rgba(255,100,100,.15);border-radius:3px;padding:.07rem .2rem;font-size:1rem;color:var(--red)" title="Supprimer"><i class="bi bi-trash" aria-hidden="true"></i></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1.2fr 1.5fr .7fr .6fr 65px;gap:.25rem;padding:.2rem .4rem;align-items:center;border-top:1px solid rgba(255,255,255,.04);background:rgba(255,100,100,.02)">
+          <span style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Sophie M.</span>
+          <span style="font-family:var(--mono);font-size:1.1rem;color:var(--fig-label)">s.martin@…</span>
+          <span class="level-badge lv-bronze" style="font-size:1rem">🥉 Bronze</span>
+          <div style="background:rgba(255,100,100,.07);border:1px solid rgba(255,100,100,.2);border-radius:20px;padding:.04rem .25rem;font-family:var(--sans);font-size:1rem;color:var(--red);text-align:center">Bloqué</div>
+          <div style="display:flex;gap:.18rem">
+            <div style="background:rgba(80,200,120,.07);border:1px solid rgba(80,200,120,.15);border-radius:3px;padding:.07rem .2rem;font-size:1rem;color:var(--green)" title="Activer"><i class="bi bi-person-check" aria-hidden="true"></i></div>
+            <div style="background:rgba(74,158,255,.07);border:1px solid rgba(74,158,255,.2);border-radius:3px;padding:.07rem .2rem;font-size:1rem;color:var(--blue)"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i></div>
+            <div style="background:rgba(255,100,100,.07);border:1px solid rgba(255,100,100,.15);border-radius:3px;padding:.07rem .2rem;font-size:1rem;color:var(--red)"><i class="bi bi-trash" aria-hidden="true"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:.5rem">
+      <div class="sub-card">
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:600;color:var(--blue);margin-bottom:.25rem"><i class="bi bi-person-check me-1"></i>Activer / Bloquer</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Un membre bloqué ne peut plus se connecter. Ses données sont conservées et il peut être réactivé à tout moment.</div>
+      </div>
+      <div class="sub-card">
+        <div style="font-family:var(--sans);font-size:1.1rem;font-weight:600;color:var(--amber);margin-bottom:.25rem"><i class="bi bi-arrow-counterclockwise me-1"></i>Réinitialiser</div>
+        <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">Remet à zéro les points fidélité, le panier et la wishlist du membre. Le compte reste actif.</div>
+      </div>
+    </div>
+    <div class="callout danger" style="margin-top:.45rem"><div class="callout-icon">🛡</div><div>La <strong>suppression définitive</strong> d'un compte nécessite une double confirmation. Cette action est <strong>irréversible</strong> — toutes les données du membre sont effacées.</div></div>
+  </div>
+  <div class="card-footer-bar">
+    <div class="section-meta"><span class="meta-tag gold">CRUD membres</span><span class="meta-tag blue">Recherche live</span><span class="meta-tag green">Double confirm.</span></div>
+    <button class="btn-dl" onclick="downloadMockup('mk-c16','16-admin-membres')" aria-label="Télécharger le chapitre 16 Admin Membres en WebP"><i class="bi bi-download" aria-hidden="true"></i> WebP</button>
+  </div>
+</article>
+
+</main>
+
+<!-- Footer -->
+<footer style="background:var(--char);border-top:1px solid rgba(201,168,76,.12);padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem" role="contentinfo" aria-label="Pied de page du mode d'emploi CHRONO PRESTIGE">
+  <div>
+    <div style="font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--ivory)">CHRONO PRESTIGE <span style="color:var(--gold)">— Mode d'emploi</span></div>
+    <div style="font-family:var(--sans);font-size:1.1rem;color:var(--silver)">MODE 83 · DWWM · Patrick Lemaire · Session 2026–2027 · Draguignan (83)</div>
+  </div>
+  <div style="display:flex;gap:.75rem;align-items:center;flex-wrap:wrap">
+    <span class="level-badge lv-bronze">🥉 Bronze : 0 pts</span>
+    <span class="level-badge lv-silver">🥈 Silver : 500 pts</span>
+    <span class="level-badge lv-gold">🥇 Gold : 2 000 pts</span>
+    <span class="level-badge lv-platinum">👑 Platinum : 5 000 pts</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+<script>
+// Fonction de téléchargement des mockups
+</script>
+</body>
+</html>
